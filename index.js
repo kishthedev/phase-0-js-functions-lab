@@ -1,5 +1,5 @@
 function calculateTax(amount) {
-    return 10 * amount / 110
+    return (10 * amount) / 100
 }
 
 function convertToUpperCase(text) {
